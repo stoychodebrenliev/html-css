@@ -1,15 +1,24 @@
 # HTML & CSS Projects
 
-This repository contains projects and exercises created during my HTML & CSS course.
+A collection of projects created during my HTML & CSS course.
 
-The main focus of the projects is building web page structures with semantic HTML and styling them with CSS based on provided designs.
+## Projects
 
-## Technologies
+### Vintage Cuts
 
-- HTML5
-- CSS3
-- Flexbox
-- CSS Grid
-- Forms
-- Positioning
-- Typography
+A static web page recreated from a provided design.
+
+[🌐 Live Demo](https://stoychodebrenliev.github.io/html-css/vintage-cuts/)  
+[📁 Source Code](./vintage-cuts/)
+
+---
+
+### Responsive Page
+
+A responsive web page created with HTML5 and CSS3.
+
+[🌐 Live Demo](https://stoychodebrenliev.github.io/html-css/responsive-design/)  
+[📁 Source Code](./responsive-design/)
+
+[🌐 Live Demo](https://stoychodebrenliev.github.io/html-css/responsive-design-2/)  
+[📁 Source Code](./responsive-design-2/)
